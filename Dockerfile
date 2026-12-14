@@ -1,7 +1,7 @@
 # Build stage: the full Go toolchain, discarded after the build.
 # Images are pinned by digest as well as tag, so a re-pushed tag can't change what
 # gets built. Dependabot proposes updates to both.
-FROM golang:1.27.3-trixie@sha256:fbb7ae40b62ff8afe31662df570d39b4f5052ac32b90dae8e60d7657a20a74f4 AS build
+FROM golang:1.27.5-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS build
 
 WORKDIR /src
 # Download modules in their own layer, so code changes don't re-download them
